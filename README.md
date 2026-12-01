@@ -1,19 +1,26 @@
-![Advait Pathak · Mechanical Engineering at IIT (BHU), Varanasi](profile-banner.svg)
+![Advait Pathak · Mechanical Engineering at IIT (BHU), Varanasi](signal-field.svg)
 
-I study mechanical engineering at IIT (BHU), Varanasi. My projects usually start with a question I can test, from deciding when an AI answer needs a second check to testing an intuition about stock returns.
+I build machine learning tools and study how stocks behave. Two recent projects took me from the cost of double-checking an AI answer to a market pattern that challenged my first guess.
 
 ## ControlPlane
 
-**When is an AI answer worth double-checking?** ControlPlane weighs the likely cost of a wrong answer against the cost of verifying it. Mandatory safety checks still run when the budget is tight. In the support chatbot demo, you can follow a routine lookup and a potential data leak side by side with the checks, costs, and decisions each one triggers.
+**When is an AI answer worth checking twice?** ControlPlane weighs the potential harm of a wrong answer against the cost of another check. Mandatory safety checks always run.
 
-[Walk through the demo](https://github.com/Advait-Pathak9222/BurningShadows#demo) · [Explore the code](https://github.com/Advait-Pathak9222/BurningShadows)
+In the support chatbot demo, try a routine lookup, then the data-leak scenario. The console shows which checks ran, what they cost, and how the system reached its decision.
+
+[**Open the demo walkthrough →**](https://github.com/Advait-Pathak9222/BurningShadows#demo) · [Source code](https://github.com/Advait-Pathak9222/BurningShadows)
 
 ## Trexquant Alpha Challenge
 
-**Do profitable companies bounce back more after an overnight drop?** I expected a stronger rebound. In my test, the more profitable companies bounced back less. That finding changed how I explained the signal. I researched daily long–short strategies across the US Top 1000 stock universe and cleared the presentation round.
+I tested daily long–short strategies across the US Top 1000 stock universe and cleared the presentation round.
 
-## More projects to explore
+> **A finding that changed my mind**  
+> I expected more profitable companies to rebound more strongly after an overnight drop. In my test, they rebounded less. That changed how I explained the signal.
 
-- [Financial document intelligence](https://github.com/Advait-Pathak9222/Hybrid-SLM-LLM-Routing-System-for-Financial-Document-Intelligence) · Routing financial document tasks between small and large language models.
-- [Adobe Behaviour Simulation Challenge](https://github.com/Advait-Pathak9222/Adobe_Behaviour_Simulation_Challenge_InterIIT) · My Inter IIT behaviour simulation project.
-- [Taxi demand prediction](https://github.com/Advait-Pathak9222/Taxi-Cab-Demand-Prediction) · Forecasting demand for cab rides.
+## Selected repositories
+
+| Project | What I explored |
+| --- | --- |
+| [Financial document intelligence](https://github.com/Advait-Pathak9222/Hybrid-SLM-LLM-Routing-System-for-Financial-Document-Intelligence) | Routing document tasks between small and large language models |
+| [Adobe Behaviour Simulation](https://github.com/Advait-Pathak9222/Adobe_Behaviour_Simulation_Challenge_InterIIT) | Modelling behaviour for the Inter IIT challenge |
+| [Taxi demand prediction](https://github.com/Advait-Pathak9222/Taxi-Cab-Demand-Prediction) | Forecasting demand for cab rides |
