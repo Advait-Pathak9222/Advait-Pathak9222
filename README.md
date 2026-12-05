@@ -17,10 +17,9 @@ I tested daily long–short strategies across the US Top 1000 stock universe and
 > **A finding that changed my mind**  
 > I expected more profitable companies to rebound more strongly after an overnight drop. In my test, they rebounded less. That changed how I explained the signal.
 
-## Selected repositories
+## Recent projects
 
-| Project | What I explored |
+| Project | What it does |
 | --- | --- |
-| [Financial document intelligence](https://github.com/Advait-Pathak9222/Hybrid-SLM-LLM-Routing-System-for-Financial-Document-Intelligence) | Routing document tasks between small and large language models |
-| [Adobe Behaviour Simulation](https://github.com/Advait-Pathak9222/Adobe_Behaviour_Simulation_Challenge_InterIIT) | Modelling behaviour for the Inter IIT challenge |
-| [Taxi demand prediction](https://github.com/Advait-Pathak9222/Taxi-Cab-Demand-Prediction) | Forecasting demand for cab rides |
+| [NyayaMitra · Kuku FM](https://github.com/Advait-Pathak9222/KUKU-FM_IIT-BHU-_Advait_Pathak) | Turns a Hindi or Hinglish account of a civil dispute into a draft legal notice, asking follow-up questions when facts are missing. |
+| [Prescription Sahayak · Sarvam AI](https://github.com/Advait-Pathak9222/Sarvam_Prescription_agent) | Reads a photographed prescription aloud in one of 11 Indian languages and flags unclear details for a pharmacist to confirm. |
