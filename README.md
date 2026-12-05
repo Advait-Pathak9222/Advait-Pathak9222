@@ -1,4 +1,4 @@
-![Advait Pathak · Mechanical Engineering at IIT (BHU), Varanasi](signal-field.svg)
+![Advait Pathak · IIT BHU Varanasi · Pixel skyline above the ghats](pixel-ghats.svg)
 
 I build machine learning tools and study how stocks behave. Two recent projects took me from the cost of double-checking an AI answer to a market pattern that challenged my first guess.
 
