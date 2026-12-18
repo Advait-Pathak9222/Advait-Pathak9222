@@ -29,3 +29,5 @@ I tested daily long–short strategies across the US Top 1000 stock universe and
 My merged contributions to MetaBrainz's ListenBrainz include fixing [manual listen entry at noon and midnight](https://github.com/metabrainz/listenbrainz-server/pull/4103), improving validation for [additional listen information](https://github.com/metabrainz/listenbrainz-server/pull/4101) and [listen metadata](https://github.com/metabrainz/listenbrainz-server/pull/4107), and adding [web and API route registration tests](https://github.com/metabrainz/listenbrainz-server/pull/4102).
 
 For the [playlist recording search issue](https://tickets.metabrainz.org/browse/LB-1344), I tested adding live and studio versions of the same track on two local builds. Automated browser tests checked the saved MusicBrainz recording IDs and playlist order after reload.
+
+Two other changes include before-and-after screenshots and local test steps for [Fresh Releases links when album metadata is missing](https://github.com/metabrainz/listenbrainz-server/pull/4143#testing) and [short tracks missing from BrainzPlayer history](https://github.com/metabrainz/listenbrainz-server/pull/4156#testing).
